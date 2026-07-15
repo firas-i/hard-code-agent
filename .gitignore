@@ -8,6 +8,9 @@ __pycache__/
 venv/
 env/
 
+# Claude Code settings — keep local, don't publish
+.claude/
+
 # OS / editor
 .DS_Store
 Thumbs.db
